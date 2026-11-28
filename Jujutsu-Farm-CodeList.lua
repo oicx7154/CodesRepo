@@ -1,7 +1,11 @@
 return {
     Code = {
-    "PROJECTION",
-    "220KLIKES",
+    "WELCOME",
+    "DOMAIN",
+    "CURSED",
+    "LUCKY",
+    "COMPANION",
+    "BOOP"
     };
-    Update= "更新了2个兑换码\n移除2个code\n可能有些无效了\n日期:2026/10/1",
+    Update= "更新了6个兑换码\n移除0个code\n可能有些无效了\n日期:2026/11/29",
 }
